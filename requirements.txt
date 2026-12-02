@@ -1,0 +1,6 @@
+alphagenome==0.10.0
+pandas
+pyarrow
+pysam
+requests
+python-dotenv
